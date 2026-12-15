@@ -1,78 +1,87 @@
 ---
 title: "On The Measure of Intelligence"
-description: "Just some thoughts on the current state of AI researchand the future of intelligence."
+description: "Just some thoughts on the current state of AI research and the future of intelligence."
 pubDate: "December 15 2026"
 heroImage: "/blog/on-the-measure-of-intelligence/cover.svg"
 tags: ["Personal Thought", "Research"]
 draft: true
 ---
 
-import CaptionedImage from "@/components/CaptionedImage.astro";
 import Link from "@/components/Link.astro";
 
 ## Introduction
 
 Without a doubt, ChatGPT may be the first "AI product" that got both the research community and the general public
-hooked on language models. With those large language models (LLMs) progress was no longer measured in years but in months.
-Just scale and compute, and the models would get better.
+hooked on language models. With large language models (LLMs), progress was no longer measured in years, but in months.
+Just scale data and compute, and the models would get better.
 
-The capabilities of modern LLMs are impressive, from Google designing new TPU chips using Gemini to latest mathematical proofs,
-I can say that LLMs are a _spark of intelligence_ in the field of AI research. Though, at what cost? Here, I'd like
-to just share some personal thoughts on my perspective of where the AI research community is heading and potential
-implications.
+The capabilities of modern LLMs are impressive. From [Google designing new TPU chips using Gemini](https://deepmind.google/blog/alphaevolve-impact/) to recent mathematical proofs,
+I can say that LLMs are a [_spark of intelligence_](https://arxiv.org/abs/2303.12712) in the field of AI research. Though, at what cost? Here, I'd like
+to share some personal thoughts on where the AI research community is heading and its potential implications.
 
-## The Deceit of LLMs
+## The Illusion of Scale
 
-As I mentioned it above, most of flashy news in AI nowadays are about LLMs. For instance, OpenAI using ChatGPT to write
-a proof of the Navier-Strokes equations, or Google Gemini designing new TPU chips. But, I believe what the headline is
-minimazing is the cost of such achievements.
+As I mentioned above, most of the flashy news in AI nowadays is about LLMs, like OpenAI using ChatGPT to write
+a [proof of the Navier-Stokes equations](https://openai.com/index/navier-stokes-solution/), or Google Gemini designing new TPU chips. What the headlines
+minimize, however, is the cost of such achievements.
 
-In the Navier-Strokes proof, OpenAI spawned a swarm of 10k of their latest GPT models at the time to work on that.
-In papers like FunSearch or AlphaProof, even though guided by an evolutionary search process, the sheer amount of
-compute used to find these solutions is staggering. What I mean is that those _stochastic parrots_ are really
-good **brute forcers**. Matter of fact, the state of SOTA reinforcement learning for LLM is still dependant on a verifiable reward function.
-It is true that RL needs a reward function to provide a sense of progress but so far on domains requiring a kind of
-free form of reasoning, proper RL environments are still lacking. That is why domains like mathematics, programming,
-and chemistry are still the most popular domains for LLMs research. It is easy to have a notion of "_this is correct_".
-But could you tell me what is the reward function for a LLM to learn how to write a good poem? Or to write a good story? Or to write a good essay?
-These all befall into the domain of _subjective reasoning_ and so far, there is no clear way to define a reward function for those.
+In the Navier-Stokes proof, OpenAI spawned a [swarm of 10k of their latest GPT models](https://venturebeat.com/technology/openai-solves-longstanding-math-problem-with-10-000-agent-swarm-but-cant-rule-out-benefitting-from-a-researchers-private-codex-data) at the time to grind through it.
+In papers like [FunSearch](https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/) or [AlphaProof](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/), even when guided by an evolutionary search process, the sheer amount of
+compute used to find these solutions is staggering. What I mean is that those [_stochastic parrots_](https://doi.org/10.1145/3442188.3445922) are really
+good **brute forcers**. Matter of fact, the state of SOTA reinforcement learning for LLMs is still dependent on a
+verifiable reward function. It is true that RL needs a reward function to provide a sense of progress, yet on domains
+requiring a freer form of reasoning, proper RL environments are still lacking. That is why domains like mathematics or
+programming remain the most popular domains for LLM research: it is easy to have a clean notion of "_this is correct_."
+But could you tell me what the reward function is for an LLM to learn how to write a good poem? Or a good story? Or a good essay?
+These all fall into the domain of _subjective reasoning_, and so far, there is no clear way to define a reward function for them.
 
-As a field, I noticed that most of papers nowadays revolve around scaling up these language models or tweaking a loss function
-to adapt them to a new domain. AI research as a field, kind of converged into a _minima_, I hope that it is not a _local minima_.
-I am not saying that LLMs are useless, no, actually they proved that _machine intelligence is possible_.
-What I am saying is that maybe we got a bit too comfortable with the state of things.
+As a field, I notice that most papers nowadays revolve around scaling up these language models or tweaking a loss function
+to adapt them to a new domain. AI research has kind of converged into a _minimum_. I just hope it is not a _local minimum_.
+I am not saying that LLMs are useless; actually, they proved that **_machine intelligence is possible_**.
+What I am saying is that maybe we got a bit too comfortable with the current state of things.
 
-What I loathe the most about modern SOTA models is the fact that they are marketed as _models providing the maximum intelligence per FLOP_.
-And yet, this so called intelligence is always measured on programming tasks. It feels like models are being tailormade
-for developers on one hand. On the other, this is pure speculation from my side, but I think \*_LLMs failed_. They failed
-in the sense that they did not bring the intelligent breaktrough that researchers were hoping for. Therefore, SOTA AI become
-just a tool marketed to corporations and developers to monetize somehow the research effort. It is easy to summarize emails,
-orchestrate an agentic workflow and all, but even real agency is still something to uncover, maybe that is why Recursive Self-Improvement
-(RSI) is the buzzword lately. RSI on its own needs to be defined, because everyone seems to have a different
-vision of it, same thing with **world models**.
+The biggest disconnect I see in modern SOTA models is how they are marketed as _models providing the maximum intelligence per FLOP_.
+And yet, this intelligence is almost always measured on programming tasks. On one hand, it makes sense: coding tools, email summarization,
+and agentic workflows deliver genuine, immediate value to developers and enterprises, and labs need to monetize massive research efforts.
+On the other (and this is my own perspective), I think **LLMs hit a ceiling on general intelligence**. They succeeded as products,
+not as the sample-efficient breakthrough toward true agency that researchers were hoping for. Real agency is still something we haven't
+uncovered. Maybe that is why Recursive Self-Improvement (RSI) is the buzzword lately. RSI on its own still needs to be properly defined,
+because everyone seems to have a different vision of it. Same thing with **world models**.
 
 ## The Measure of Intelligence
 
-A common definition of is **compression**. Compression in the sense that being able to interiorize facts and concepts in
-lower dimensional representations and leveraging them to perform tasks is a sign of intelligence. A proper definition
-of the concept of intelligence is nowhere to be found, but the compression perspective is a good starting point in my opinion.
+If Section 2 is about measuring intelligence by peak output at massive compute, the real question is what we should be
+measuring instead. Back in 2019, François Chollet used the same title as this post, [_On the Measure of Intelligence_](https://arxiv.org/abs/1911.01547), to
+argue that intelligence should not be judged by static skill on a benchmark, which you can always buy with enough data and
+compute, but by **skill-acquisition efficiency**: how cheaply a system turns limited experience into competence in an unfamiliar domain.
 
-Looking at all the knowledge mankind has accumulated over the years, I can say that it is through our trial and errors,
-interacting with the world that we developed a sense of know-how depending on the context. And this I believe
-is the key to intelligence. The ability to adapt to a new environment and learn from it; the whole promise of RL.
-But putting RL aside, our brains are in a constant learning process, the whole _continual learning_ that we are trying to achieve.
-Even though LLMs are trained mostly on text data, it is unphantomable how impressive it was when the latest Claude model
-was able to tackle robotics tasks out of the box. It is as if the model developed a notion of _"common sense"_ through its
-training process.
+Another closely related definition of intelligence is **compression**: the ability to interiorize facts and concepts into
+lower-dimensional representations and leverage them to perform new tasks. A single, universally accepted definition of
+intelligence is nowhere to be found, but pairing Chollet's efficiency framing with compression is a solid starting point.
 
-That is why I am really excited about methods like JEPA. Even though it is still in its infancy, the fact that we are trying
-to abstract away the high dimensionality of the world into a lower dimensional representation is a step in the right direction.
-Us as humans, are not doing a perfect memorization of the world, but we abstract it into _concepts_ and _notions_ that allows us
-to reason about it in a _lossless_ manner.
+Looking at all the knowledge mankind has accumulated over the years, it is through trial and error,
+interacting with the world, that we developed a sense of know-how depending on the context. And this, I believe,
+is the key to intelligence: the ability to adapt to a new environment and learn from it, which is the original promise of RL.
+Even putting RL aside, our brains are in a constant learning process, the _continual learning_ that the field is still trying to crack.
+That said, even though LLMs are trained mostly on text data, it was unfathomable how impressive it was when the [latest Claude model was able to tackle robotics tasks](https://www.anthropic.com/research/claude-plays-robotics) out of the box. It is as if the model developed a rough notion of _"common sense"_ through its
+training process, showing that broad adaptability is not out of reach.
 
-To truely measure intelligence, machine intelligence as what the research community is trying to achieve, maybe we should
-approach the problem from a perspective combining the best of JEPA and LLMs. Having models solve problems out of the box
-is a sign that adaptability is possible, we just need to find a way to make it _elegant_ and _efficient_, not by running
-a 1 trillion parameter model.
+That is why I am genuinely excited about methods like [JEPA](https://openreview.net/pdf?id=BZ5a1r-kVsf). Even though it is still in its infancy, the idea of
+abstracting away the high dimensionality of the world into a lower-dimensional representation is a step in the right direction.
+As humans, we do not do a perfect, pixel-by-pixel memorization of the world. Our abstraction is deliberately _lossy_: we discard
+irrelevant noise and compress reality into _concepts_ and _notions_ that preserve the causal structure we actually need to reason.
+
+To truly measure machine intelligence, maybe we should approach the problem from a perspective that combines the best of JEPA
+and LLMs. Having models solve problems out of the box proves that adaptability is possible; we just need to make it _elegant_
+and _efficient_, rather than brute-forcing it with a 1 trillion parameter model.
 
 ## Conclusion
+
+LLMs gave us a genuine spark of machine intelligence, and there is no going back from what they unlocked. **But a spark is not
+the whole fire**. Right now, the field is pouring unprecedented energy into polishing a single paradigm, measuring progress by how
+well a massive swarm of models can brute-force verifiable benchmarks or automate a developer's IDE.
+
+If we want to climb out of this local minimum, we have to stop equating _more compute_ with _more intelligence_. The next real
+breakthrough won't come from a system that needs 10,000 copies of itself to solve one problem. It will come from models that
+abstract the world efficiently, learn continually from interaction, and adapt on the fly at a fraction of the cost. Until we
+start measuring _that_, we aren't measuring intelligence. **We're just measuring scale.**
