@@ -1,7 +1,6 @@
 ---
 import Container from "@/components/Container.astro";
 import type { CollectionEntry } from "astro:content";
-import BaseHead from "../components/BaseHead.astro";
 
 type Props = CollectionEntry<"blog">["data"];
 
@@ -15,10 +14,7 @@ const {
 } = Astro.props;
 ---
 
-<html lang="en">
-  <head>
-    <BaseHead title={title} description={description} image={heroImage} />
-    <style>
+<style>
       .hero-image {
         width: 100%;
         margin-bottom: 2rem;
@@ -60,11 +56,8 @@ const {
       :global(.dark) .prose {
         color: rgb(var(--gray-light));
       }
-    </style>
-  </head>
+</style>
 
-  <body>
-    <main>
       <Container>
         <article class="animate my-8">
           {
@@ -106,6 +99,3 @@ const {
           </div>
         </article>
       </Container>
-    </main>
-  </body>
-</html>
